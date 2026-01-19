@@ -1,27 +1,184 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shades – Landing Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #e9f0f6;
+            color: #1d1d1d;
+        }
 
-<title>My First Webpage</title>
-<link rel=
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: transparent;
+        }
 
-"stylesheet" href=
+        nav .logo {
+            font-weight: bold;
+            font-size: 22px;
+        }
 
-"styles.css">
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
 
+        nav ul li {
+            cursor: pointer;
+        }
+
+        nav .btn {
+            padding: 10px 20px;
+            border: 2px solid #3793ff;
+            border-radius: 6px;
+            color: #3793ff;
+            cursor: pointer;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            text-align: center;
+            padding: 110px 20px;
+        }
+
+        .hero h4 {
+            letter-spacing: 2px;
+            font-size: 13px;
+            color: #57718a;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #57718a;
+            max-width: 500px;
+            margin: 0 auto 30px;
+        }
+
+        /* EMAIL INPUT */
+        .subscribe-box {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .subscribe-box input {
+            width: 260px;
+            padding: 15px;
+            border: none;
+            border-radius: 6px 0 0 6px;
+            outline: none;
+        }
+
+        .subscribe-box button {
+            padding: 15px 25px;
+            border: none;
+            background: #f85946;
+            color: white;
+            border-radius: 0 6px 6px 0;
+            cursor: pointer;
+        }
+
+        .trusted {
+            text-align: center;
+            color: #57718a;
+            margin-top: 10px;
+        }
+
+        /* FEATURES */
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            padding: 60px 10px;
+            text-align: center;
+        }
+
+        .feature-box {
+            max-width: 200px;
+        }
+
+        .feature-box h3 {
+            margin-bottom: 10px;
+        }
+
+        .feature-box p {
+            font-size: 14px;
+            color: #57718a;
+        }
+
+        @media (max-width: 800px) {
+            .features {
+                flex-direction: column;
+                gap: 30px;
+            }
+        }
+    </style>
 </head>
-
 <body>
 
-<h1>Welcome!</h1>
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">Shades</div>
+        <ul>
+            <li>Free Landing Pages</li>
+            <li>Features</li>
+            <li>Services</li>
+            <li>Pricing</li>
+            <li>Contact</li>
+        </ul>
+        <div class="btn">Get started</div>
+    </nav>
 
-<p>This is my first webpage.</p>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h4>PRESENT YOUR SERVICE</h4>
+        <h1>Make landing page<br>fast and easily.</h1>
+        <p>
+            Create custom landing pages with Shades that convert more visitors 
+            than any website—no coding required.
+        </p>
 
-<footer>
-This is the Footer
-</footer>
+        <div class="subscribe-box">
+            <input type="email" placeholder="Enter your email">
+            <button>Subscribe</button>
+        </div>
+
+        <div class="trusted">Trusted by over 50,000+ customers</div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+        <div class="feature-box">
+            <h3>Easy to Use</h3>
+            <p>Editing and customizing Essential Landing is easy and fast.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>100% Responsive</h3>
+            <p>Your pages look great on any device.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>50+ New Pages</h3>
+            <p>Build anything you want with modern layouts.</p>
+        </div>
+    </section>
 
 </body>
-
 </html>
